@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escola Horizonte do Saber</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'primary': '#005A9C',
+              'primary-dark': '#00487C',
+              'secondary': '#FDB813',
+              'light-blue': '#E6F0F8',
+              'dark-gray': '#333333',
+              'medium-gray': '#666666',
+            },
+            fontFamily: {
+              sans: ['Nunito Sans', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body class="font-sans">
+
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-primary">Horizonte do Saber</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#" class="text-dark-gray hover:text-primary transition">Sobre Nós</a>
+                <a href="#" class="text-dark-gray hover:text-primary transition">Acadêmico</a>
+                <a href="#" class="text-dark-gray hover:text-primary transition">Admissões</a>
+                <a href="#" class="text-dark-gray hover:text-primary transition">Vida Estudantil</a>
+                <a href="#" class="text-dark-gray hover:text-primary transition">Contato</a>
+            </div>
+            <a href="#" class="hidden md:block bg-primary text-white font-semibold py-2 px-6 rounded-lg hover:bg-primary-dark transition">
+                Portal do Aluno
+            </a>
+            <button class="md:hidden text-dark-gray">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <main class="h-full w-auto bg-white py-4">
+        <form action="criar-conta" id="criar-conta" class="flex align-center flex-col gap-3">
+           <div class="mx-auto">
+                <label for="fname">First name:</label><br>
+                <input class="border border-1 border-black" type="text" id="fname" name="fname"><br>
+           </div>
+            <div class="mx-auto">
+                <label for="lname">Last name:</label><br>
+                <input class="border border-1 border-black" type="text" id="lname" name="lname"><br>
+            </div>
+            <div class="mx-auto">
+                <label for="password">Passsword:</label><br>
+                <input class="border border-1 border-black" type="text" id="password" name="password"><br>
+            </div>
+                        <div class="mx-auto">
+                <label for="password">Repeat Password:</label><br>
+                <input class="border border-1 border-black" type="text" id="repeatpassword" name="repeatpassword"><br>
+            </div>
+            <div class="mx-auto">
+                <label for="password">CPF:</label><br>
+                <input class="border border-1 border-black" type="number" id="cpf" name="cpf"><br>
+            </div>
+            <div class="mx-auto">
+                <button class="bg-white rounded-lg p-1 border border-1 border-black rounded-3 px-3"><input type="submit" id="submitButton" name="SubmitButton"></button>
+            </div>
+        </form>
+        <p id="erro" style="color: red;"></p>
+    </main>
+    <footer class="bg-dark-gray text-white">
+        <div class="container mx-auto px-6 py-12 grid md:grid-cols-4 gap-8">
+            <div>
+                <h3 class="text-2xl font-bold mb-4">Horizonte do Saber</h3>
+                <p class="text-gray-400">Educando mentes e construindo futuros desde 1998.</p>
+            </div>
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Links Rápidos</h4>
+                <ul>
+                    <li class="mb-2"><a href="#" class="hover:underline text-gray-400">Sobre Nós</a></li>
+                    <li class="mb-2"><a href="#" class="hover:underline text-gray-400">Admissões</a></li>
+                    <li class="mb-2"><a href="#" class="hover:underline text-gray-400">Acadêmico</a></li>
+                    <li class="mb-2"><a href="#" class="hover:underline text-gray-400">Contato</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Contato</h4>
+                <p class="text-gray-400 mb-2">Rua do Saber, 123, Rio de Janeiro, RJ</p>
+                <p class="text-gray-400 mb-2">(21) 99999-8888</p>
+                <p class="text-gray-400">contato@horizontedosaber.com</p>
+            </div>
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Redes Sociais</h4>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-white"><ion-icon name="logo-instagram" size="large"></ion-icon></a>
+                    <a href="#" class="text-gray-400 hover:text-white"><ion-icon name="logo-facebook" size="large"></ion-icon></a>
+                    <a href="#" class="text-gray-400 hover:text-white"><ion-icon name="logo-linkedin" size="large"></ion-icon></a>
+                </div>
+            </div>
+        </div>
+        <div class="bg-black text-center py-4">
+            <p class="text-gray-500 text-sm">© 2025 Escola Horizonte do Saber. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
